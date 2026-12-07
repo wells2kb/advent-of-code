@@ -15,9 +15,14 @@ fn first() {
     let mut iter1 = verts.iter();
     while let Some(&(r1, c1)) = iter1.next() {
         let mut iter2 = iter1.clone();
-        while let Some(&(r2, c2)) = iter2.next() && r1 == r2 {
+        while let Some(&(r2, c2)) = iter2.next()
+            && r1 == r2
+        {
             let w = c2 - c1;
-            if r1 + w < INPUT.len() && INPUT[r1 + w].chars().nth(c1).unwrap() == '#' && INPUT[r1 + w].chars().nth(c2).unwrap() == '#' {
+            if r1 + w < INPUT.len()
+                && INPUT[r1 + w].chars().nth(c1).unwrap() == '#'
+                && INPUT[r1 + w].chars().nth(c2).unwrap() == '#'
+            {
                 count += 1;
             }
         }
@@ -49,7 +54,8 @@ fn second() {
                 if c1 >= r_diff
                     && r2 + c_diff < INPUT.len()
                     && INPUT[r1 + c_diff].chars().nth(c1 - r_diff).unwrap() == '#'
-                    && INPUT[r2 + c_diff].chars().nth(c2 - r_diff).unwrap() == '#' {
+                    && INPUT[r2 + c_diff].chars().nth(c2 - r_diff).unwrap() == '#'
+                {
                     count += 1;
                 }
             }
@@ -207,4 +213,3 @@ const INPUT: [&str; 141] = [
     "..#..................................................................#.................#......#........#...........##...............#........",
     "..#................................#...................#....#............................................................#...................",
 ];
-

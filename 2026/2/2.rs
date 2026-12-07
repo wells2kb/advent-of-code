@@ -9,7 +9,7 @@ fn first() {
             'g' => 3,
             'b' => 4,
             'v' => 5,
-            _ => panic!()
+            _ => panic!(),
         };
 
         steps += position - index + (if index < position { 0 } else { 6 });

@@ -10,7 +10,7 @@
       packages.${system}.default = pkgs.mkShell {
         packages = with pkgs; [
           rustc
-          cargo
+          rustfmt
           rust-analyzer
         ];
       };
