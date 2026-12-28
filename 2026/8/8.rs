@@ -37,8 +37,4 @@ fn main() {
     second();
 }
 
-//     *
-// abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
-
-const _INPUT: (&str, usize, usize) = ("abcde", 60, 8);
 const INPUT: (&str, usize, usize) = ("bwqmgcjh", 1334, 16);
