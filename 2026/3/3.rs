@@ -1,5 +1,3 @@
-// use std::collections::HashSet;
-
 fn first() {
     let mut count = 0;
     let mut verts = Vec::new();
